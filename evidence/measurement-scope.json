@@ -1,0 +1,14 @@
+{
+  "archived_datasets": 9,
+  "decoded_csi": 25209,
+  "historical_decoded": 17424,
+  "december_decoded": 7785,
+  "december_selected": 4994,
+  "physical_video_recordings": 2,
+  "video_representations": 4,
+  "sampled_video_frames": 15358,
+  "roi_lag_rows": 184224,
+  "motion_decoded": 4114,
+  "motion_selected": 3140,
+  "motion_supported_seconds": 411
+}

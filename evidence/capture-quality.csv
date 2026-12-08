@@ -1,0 +1,3 @@
+session,decoded,selected,excluded,selected_gi400,selected_gi800,max_selected_gap_s,max_decoded_gap_s
+Session A,3829,2562,1267,2413,149,11.163676948,0.613474096
+Session B,3956,2432,1524,1773,659,13.447022675,0.640347188
